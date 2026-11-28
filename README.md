@@ -21,6 +21,9 @@ Note: technically speaking, everything is open to feedback and encouraged.
 **What's being tracked:**
 - [The AI Governance Window](https://www.systemsofthought.com/governance/) | [governance-tracker](https://github.com/jediwright/governance-tracker) (repo) — a quarterly read on whether the window for binding democratic governance of AI is opening or closing. Latest: Q3 2026, **Narrowing, by a thin margin** ([the assessment](https://www.systemsofthought.com/ai-governance-window-q3-2026/)).
 
+**What's released:**
+- [live-auto-sampler](https://github.com/jediwright/live-auto-sampler) ([1.0.0](https://github.com/jediwright/live-auto-sampler/releases/tag/v1.0.0)) — a free set of Max for Live devices that samples a hardware drum machine into Ableton Live: every kit captured, normalized and built into Drum Racks. A separate build from the governance work.
+
 **The argument in long form:** [Full Personhood](https://www.systemsofthought.com/full-personhood/) 
 — the governance model AI requires and capitalism never built
 
@@ -112,6 +115,16 @@ One caveat on the repo: the app still runs the original April 2026 method. I reb
 
 ---
 
+## Live Auto-Sampler
+
+Another separate track: a tool for sampling hardware into Ableton Live.
+
+**[live-auto-sampler](https://github.com/jediwright/live-auto-sampler)** — A set of Max for Live devices that samples a hardware drum machine or synth for you. It selects each kit on the machine over MIDI, plays every key, records each sound to its own file, normalizes the files, and writes an Ableton Drum Rack for each kit. A preflight checks the setup before a run, and a report afterwards says what was captured and what to capture again. It ships no audio and no Ableton presets: you record your own machine.
+
+[Version 1.0.0](https://github.com/jediwright/live-auto-sampler/releases/tag/v1.0.0) is out, tested on macOS with Live 12.4.16 and a Roland MC-505 (all 26 preset rhythm sets, from its machine config). Manual mode captures other machines without a config. The [known limits](https://github.com/jediwright/live-auto-sampler/issues) are listed as issues, and configs for more machines are [welcome](https://github.com/jediwright/live-auto-sampler/issues/7). MIT, with the machine configs under CC0.
+
+---
+
 ## Earlier Prototypes
 
 These explored the problem space and directly informed the architecture above. They're functional demonstrations, not governed to the same standard as the current work.
@@ -133,6 +146,8 @@ These explored the problem space and directly informed the architecture above. T
 **If you build on AT Protocol:** [governedcrossing](https://github.com/jediwright/governedcrossing) holds the draft crossing-record lexicons, the conformance rules, and a live example you can check yourself. The [access-change draft](https://github.com/jediwright/governedcrossing/blob/main/drafts/access-change.md) is open for feedback until 26 October 2026.
 
 **If you want the read on AI governance:** Start with [The AI Governance Window](https://www.systemsofthought.com/governance/) for the definition and current status, then the [Q3 2026 assessment](https://www.systemsofthought.com/ai-governance-window-q3-2026/).
+
+**If you sample hardware in Ableton Live:** Download [live-auto-sampler 1.0.0](https://github.com/jediwright/live-auto-sampler/releases/tag/v1.0.0) and follow its README and [user guide](https://github.com/jediwright/live-auto-sampler/blob/main/docs/user-guide.md).
 
 **If you're interested in the governance methodology:** [governed-pr-framework](https://github.com/jediwright/governed-pr-framework) is the most portable piece — usable independently of the rest of this work.
 
@@ -162,7 +177,7 @@ Three versions are in development: a public research essay, a researcher circula
 
 ## Stack
 
-TypeScript · Rust · Python · SwiftUI · Jetpack Compose · Automerge · Keyhive · AT Protocol · SHACL · SQLite · Vitest · Tiered Content Framework (TCF) · Resonance Architecture (RA) · Unified Field Orchestrator (UFO) · MIT licensed, except the native app (Apache-2.0)
+TypeScript · Rust · Python · SwiftUI · Jetpack Compose · Automerge · Keyhive · AT Protocol · SHACL · SQLite · Vitest · Max for Live · Tiered Content Framework (TCF) · Resonance Architecture (RA) · Unified Field Orchestrator (UFO) · MIT licensed, except the native app (Apache-2.0) and the Live Auto-Sampler machine configs (CC0)
 
 Active research. Work in progress.
 
